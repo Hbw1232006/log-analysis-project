@@ -157,5 +157,3 @@ hbase shell -e "get 'log_stats', 'status_200_2026-12-01'; count 'log_stats'"
 | 分析层 | Hive 外部表与多维聚合查询 |
 | 存储层 | HBase 表与 RowKey 设计、Java API 写入、查询脚本 |
 | 文档与答辩 | 汇总报告、现场演示清单、代码与截图、答辩讲解 |
-
-> 详细分工、答辩话术与现场 6 分钟演示流程见交付文档《项目一分工与答辩话术.docx》《现场展示操作清单.docx》。
