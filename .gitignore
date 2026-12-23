@@ -1,0 +1,25 @@
+# 编译产物
+target/
+*.class
+*.jar
+
+# 大体积数据文件（仓库仅保留样例，10万行日志用脚本生成）
+data/access.log
+
+# 临时结果
+status_result.txt
+keyword_result.txt
+downloaded.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# 系统/日志
+*.log
+.DS_Store
+Thumbs.db
